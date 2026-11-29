@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" role="img" aria-label="Daluyong Maritime Academy">
+  <title>Daluyong Maritime Academy</title>
+  <!-- red horizon ring, open at the lower left -->
+  <path d="M36 16.5A48 48 0 1 1 13 86" fill="none" stroke="#c8323b" stroke-width="5.5" stroke-linecap="round"/>
+  <!-- sailboat -->
+  <path d="M61 14v58" stroke="#17217a" stroke-width="3" stroke-linecap="round"/>
+  <path d="M64.5 18 95 70H64.5z" fill="#17217a"/>
+  <path d="M57.5 26v44H32z" fill="#17217a"/>
+  <path d="M57.5 56v14H32l8.4-14z" fill="#c8323b"/>
+  <path d="M27 76h68l-9 12H38z" fill="#17217a"/>
+  <!-- waves (daluyong = big wave) -->
+  <path d="M10 96c8-7 16-7 24 0s16 7 24 0 16-7 24 0 16 7 24 0" fill="none" stroke="#1f2b96" stroke-width="5.5" stroke-linecap="round"/>
+  <path d="M22 107c7-5.5 14-5.5 21 0s14 5.5 21 0 14-5.5 21 0" fill="none" stroke="#3343b8" stroke-width="4" stroke-linecap="round" opacity=".75"/>
+</svg>
